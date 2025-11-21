@@ -1,0 +1,5 @@
+date,platform,campaign,adset,age_group,gender,impressions,clicks,spend,conversions,revenue
+2024-01-01,Facebook,Brand Awareness,A1,18-24,Male,10000,300,500,20,1500
+2024-01-02,Instagram,Brand Awareness,A2,25-34,Female,15000,500,800,35,2500
+2024-01-03,Google,Sales,B1,25-34,Female,20000,800,1200,60,5000
+2024-01-04,Facebook,Sales,B2,18-24,Male,12000,250,450,15,1200
